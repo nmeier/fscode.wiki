@@ -39,8 +39,9 @@ Which leaves RealTrim as the better alternative with a more predictable result.
 
 # Compatibility
 
-RealTrim is packaged in two versions - one for FS9/2004 (RealTrim.zip) and one for FSX SP2 (RealTrimX.zip). Please make sure to update FSX with SP2 available here to assure compatibility.
-Installation
+RealTrim is packaged in two versions - one for FS9/2004 (RealTrim.zip) and one for FSX SP2 (RealTrimX.zip). Please make sure to update FSX with SP2 available [here](http://www.microsoft.com/downloads/details.aspx?displaylang=en&FamilyID=204fee1e-f8de-4b21-9a32-5a41a3e27ff0) to assure compatibility.
+
+# Installation
 
 Please follow the packaged installation instructions.
 
@@ -54,11 +55,11 @@ Once the joystick's neutral position is reached, release the trim-button and che
 
 # Options
 
-  RealTrim|Trim Button...
+> RealTrim|Trim Button...
 
 Press the desired joystick button to be used as trim-button (ESC to cancel).
 
-  RealTrim|Adjust Trim Increments
+> RealTrim|Adjust Trim Increments
 
 FS9 only
 
@@ -66,7 +67,7 @@ The default delta per trim-click in Flight Simulator seems coarse grained and no
 
 With this option enabled RealTrim takes over the trim keys and applies a 1 degree elevator trim deflection change per click. This seems to work better for fine adjustments while keeping larger trim changes fast enough.
 
-  RealTrim|Use Mouse Wheel Trimming
+> RealTrim|Use Mouse Wheel Trimming
 
 FS9 only
 
