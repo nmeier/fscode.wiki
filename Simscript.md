@@ -36,7 +36,7 @@ Follow these steps to get Sim Script
  * Prepackaged
     * Install [VJoy driver](http://vjoystick.sourceforge.net/redirect_download_x86x64.php) for Virtual Joystick output
     * Install [Phidgets driver](http://www.phidgets.com/docs/Operating_System_Support) for Phidget input
-    * download and unzip [simscript-rXXX.zip](http://code.google.com/p/fscode/downloads) to a directory of your choice and run
+    * download and unzip simscript-rXXX.zip to a directory of your choice and run
 
     simscript.exe
 
@@ -46,10 +46,10 @@ Follow these steps to get Sim Script
     * Install [PyWin](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pywin32) (make sure to match Python version and platform] 
     * Install [VJoy driver](http://vjoystick.sourceforge.net/redirect_download_x86x64.php) for Virtual Joystick output
     * Install [driver](http://www.phidgets.com/docs/Operating_System_Support Phidgets) for Phidget input
-    * Install a [SVN client](http://subversion.apache.org/packages.html#windows)
+    * Install a git command line client
     * Checkout Sim Connect via
 
-        svn co https://fscode.googlecode.com/svn/trunk/simscript
+         git clone https://github.com/nmeier/fscode.git
 
     * run
 
