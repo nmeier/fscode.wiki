@@ -1,1 +1,1 @@
-Welcome to fscode, a collection of flight simulator tools and components
+Welcome to fscode, a collection of MS flight simulator tools and components
