@@ -1,3 +1,6 @@
+![](https://github.com/nmeier/fscode/blob/master/modules/realtrim/doc/TrimWheel.png?raw=true)
+![](https://github.com/nmeier/fscode/blob/master/modules/realtrim/doc/SimTrimWheel.png?raw=true)
+
 # Introduction
 
 RealTrim is a FS module that offers an improved, dare I say "realistic", trimming experience. It's operated by holding down a button while the sim-pilot moves the joystick from deflection to neutral: the trimming out movement. In that short moment the movement of the joystick is converted into movement of the trim wheel.
