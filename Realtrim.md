@@ -1,5 +1,5 @@
-![](https://github.com/nmeier/fscode/blob/master/modules/realtrim/doc/TrimWheel.png?raw=true)
-![](https://github.com/nmeier/fscode/blob/master/modules/realtrim/doc/SimTrimWheel.png?raw=true)
+![](https://raw.githubusercontent.com/nmeier/fscode/master/realtrim/doc/TrimWheel.png)
+![](https://raw.githubusercontent.com/nmeier/fscode/master/realtrim/doc/SimTrimWheel.png)
 
 # Introduction
 
